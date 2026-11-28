@@ -2,9 +2,9 @@
   "competition": "Serie B",
   "espnId": "ita.2",
   "date": "2026-11-28",
-  "updatedAt": "2026-11-28T20:21:43.019890+00:00",
+  "updatedAt": "2026-11-28T20:24:43.265793+00:00",
   "total": 5,
-  "liveCount": 1,
+  "liveCount": 0,
   "matches": [
     {
       "id": "401899525",
@@ -81,14 +81,14 @@
       "awayTeam": "Benevento",
       "homeScore": 3,
       "awayScore": 0,
-      "status": "SECOND_HALF",
-      "espnStatus": "STATUS_SECOND_HALF",
-      "statusDetail": "90'+2'",
-      "state": "in",
-      "elapsed": "90'+2'",
+      "status": "FINISHED",
+      "espnStatus": "STATUS_FULL_TIME",
+      "statusDetail": "FT",
+      "state": "post",
+      "elapsed": "90'+3'",
       "period": 2,
-      "isLive": true,
-      "isFinished": false,
+      "isLive": false,
+      "isFinished": true,
       "venue": "Stadio Renzo Barbera"
     }
   ]
