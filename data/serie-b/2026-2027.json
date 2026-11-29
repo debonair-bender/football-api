@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-11-28T23:17:33.493318+00:00",
+  "updatedAt": "2026-11-29T14:57:26.127025+00:00",
   "matches": [
     {
       "id": "202519",
@@ -1928,9 +1928,9 @@
       "awayTeam": "Padova",
       "stadium": "Alberto Braglia",
       "city": "Modena",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "HT",
+      "homeScore": 1,
+      "awayScore": 0,
       "espnId": "401899523"
     },
     {
@@ -1943,9 +1943,9 @@
       "awayTeam": "Mantova",
       "stadium": "Stadio Druso",
       "city": "Bolzano",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "HT",
+      "homeScore": 0,
+      "awayScore": 1,
       "espnId": "401899520"
     },
     {
