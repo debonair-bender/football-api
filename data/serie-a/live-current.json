@@ -2,9 +2,9 @@
   "competition": "Serie A",
   "espnId": "ita.1",
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T19:45:48.955704+00:00",
+  "updatedAt": "2026-11-29T19:48:42.353737+00:00",
   "total": 4,
-  "liveCount": 0,
+  "liveCount": 1,
   "matches": [
     {
       "id": "401875031",
@@ -64,13 +64,13 @@
       "awayTeam": "Juventus",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "SCHEDULED",
-      "espnStatus": "STATUS_SCHEDULED",
-      "statusDetail": "Sun, November 29th at 2:45 PM EST",
-      "state": "pre",
-      "elapsed": "0'",
-      "period": null,
-      "isLive": false,
+      "status": "FIRST_HALF",
+      "espnStatus": "STATUS_FIRST_HALF",
+      "statusDetail": "2'",
+      "state": "in",
+      "elapsed": "2'",
+      "period": 1,
+      "isLive": true,
       "isFinished": false,
       "venue": "Giuseppe Sinigaglia"
     }
