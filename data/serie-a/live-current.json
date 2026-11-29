@@ -2,9 +2,9 @@
   "competition": "Serie A",
   "espnId": "ita.1",
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T13:24:42.582962+00:00",
+  "updatedAt": "2026-11-29T13:27:43.153750+00:00",
   "total": 4,
-  "liveCount": 1,
+  "liveCount": 0,
   "matches": [
     {
       "id": "401875031",
@@ -13,14 +13,14 @@
       "awayTeam": "Fiorentina",
       "homeScore": 1,
       "awayScore": 0,
-      "status": "SECOND_HALF",
-      "espnStatus": "STATUS_SECOND_HALF",
-      "statusDetail": "90'+5'",
-      "state": "in",
-      "elapsed": "90'+5'",
+      "status": "FINISHED",
+      "espnStatus": "STATUS_FULL_TIME",
+      "statusDetail": "FT",
+      "state": "post",
+      "elapsed": "90'+6'",
       "period": 2,
-      "isLive": true,
-      "isFinished": false,
+      "isLive": false,
+      "isFinished": true,
       "venue": "Stadio Friuli"
     },
     {
