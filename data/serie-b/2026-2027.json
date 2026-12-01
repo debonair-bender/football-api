@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-11-29T23:38:55.834999+00:00",
+  "updatedAt": "2026-12-01T05:36:02.802778+00:00",
   "matches": [
     {
       "id": "202519",
@@ -1988,9 +1988,9 @@
       "awayTeam": "Avellino",
       "stadium": "Stadio Nicola Ceravolo",
       "city": "Catanzaro",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 1,
       "espnId": "401899526"
     },
     {
