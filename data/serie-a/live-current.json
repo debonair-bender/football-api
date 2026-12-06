@@ -2,9 +2,9 @@
   "competition": "Serie A",
   "espnId": "ita.1",
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T18:45:42.498141+00:00",
+  "updatedAt": "2026-12-06T18:48:43.585199+00:00",
   "total": 4,
-  "liveCount": 1,
+  "liveCount": 0,
   "matches": [
     {
       "id": "401875017",
@@ -47,14 +47,14 @@
       "awayTeam": "Udinese",
       "homeScore": 4,
       "awayScore": 0,
-      "status": "SECOND_HALF",
-      "espnStatus": "STATUS_SECOND_HALF",
-      "statusDetail": "88'",
-      "state": "in",
-      "elapsed": "88'",
+      "status": "FINISHED",
+      "espnStatus": "STATUS_FULL_TIME",
+      "statusDetail": "FT",
+      "state": "post",
+      "elapsed": "90'+1'",
       "period": 2,
-      "isLive": true,
-      "isFinished": false,
+      "isLive": false,
+      "isFinished": true,
       "venue": "Allianz Stadium"
     },
     {
