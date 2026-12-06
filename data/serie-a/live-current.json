@@ -2,9 +2,9 @@
   "competition": "Serie A",
   "espnId": "ita.1",
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T15:54:51.105790+00:00",
+  "updatedAt": "2026-12-06T15:57:48.320588+00:00",
   "total": 4,
-  "liveCount": 1,
+  "liveCount": 0,
   "matches": [
     {
       "id": "401875017",
@@ -30,14 +30,14 @@
       "awayTeam": "Atalanta",
       "homeScore": 2,
       "awayScore": 2,
-      "status": "SECOND_HALF",
-      "espnStatus": "STATUS_SECOND_HALF",
-      "statusDetail": "90'+7'",
-      "state": "in",
-      "elapsed": "90'+7'",
+      "status": "FINISHED",
+      "espnStatus": "STATUS_FULL_TIME",
+      "statusDetail": "FT",
+      "state": "post",
+      "elapsed": "90'+8'",
       "period": 2,
-      "isLive": true,
-      "isFinished": false,
+      "isLive": false,
+      "isFinished": true,
       "venue": "Olimpico"
     },
     {
