@@ -2,9 +2,9 @@
   "competition": "Serie B",
   "espnId": "ita.2",
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T15:57:48.497917+00:00",
+  "updatedAt": "2026-12-06T16:00:41.331086+00:00",
   "total": 4,
-  "liveCount": 1,
+  "liveCount": 0,
   "matches": [
     {
       "id": "401899517",
@@ -30,14 +30,14 @@
       "awayTeam": "Sudtirol",
       "homeScore": 1,
       "awayScore": 1,
-      "status": "SECOND_HALF",
-      "espnStatus": "STATUS_SECOND_HALF",
-      "statusDetail": "90'+5'",
-      "state": "in",
-      "elapsed": "90'+5'",
+      "status": "FINISHED",
+      "espnStatus": "STATUS_FULL_TIME",
+      "statusDetail": "FT",
+      "state": "post",
+      "elapsed": "90'+7'",
       "period": 2,
-      "isLive": true,
-      "isFinished": false,
+      "isLive": false,
+      "isFinished": true,
       "venue": "Partenio"
     },
     {
