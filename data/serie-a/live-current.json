@@ -2,9 +2,9 @@
   "competition": "Serie A",
   "espnId": "ita.1",
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T19:12:48.598635+00:00",
+  "updatedAt": "2026-12-07T19:33:39.903178+00:00",
   "total": 2,
-  "liveCount": 1,
+  "liveCount": 0,
   "matches": [
     {
       "id": "401875011",
@@ -13,14 +13,14 @@
       "awayTeam": "Sassuolo",
       "homeScore": 2,
       "awayScore": 1,
-      "status": "SECOND_HALF",
-      "espnStatus": "STATUS_SECOND_HALF",
-      "statusDetail": "81'",
-      "state": "in",
-      "elapsed": "81'",
+      "status": "FINISHED",
+      "espnStatus": "STATUS_FULL_TIME",
+      "statusDetail": "FT",
+      "state": "post",
+      "elapsed": "90'+8'",
       "period": 2,
-      "isLive": true,
-      "isFinished": false,
+      "isLive": false,
+      "isFinished": true,
       "venue": "Stadio Pier Luigi Penzo"
     },
     {
