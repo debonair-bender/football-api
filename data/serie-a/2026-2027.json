@@ -2,7 +2,7 @@
   "competition": "Serie A",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-06T23:59:07.586651+00:00",
+  "updatedAt": "2026-12-07T22:35:41.163079+00:00",
   "matches": [
     {
       "id": "186094",
@@ -1974,9 +1974,9 @@
       "awayTeam": "Sassuolo",
       "stadium": "Stadio Pier Luigi Penzo",
       "city": "Venezia",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 1,
       "espnId": "401875011"
     },
     {
@@ -1989,9 +1989,9 @@
       "awayTeam": "Cagliari",
       "stadium": "Stadio Artemio Franchi",
       "city": "Firenze",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 3,
+      "awayScore": 1,
       "espnId": "401875107"
     },
     {
