@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-12T02:22:28.115463+00:00",
+  "updatedAt": "2026-12-12T17:50:14.135095+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2303,9 +2303,9 @@
       "awayTeam": "Ascoli",
       "stadium": "Arena Garibaldi - Stadio Romeo Anconetani",
       "city": "Pisa",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 1,
       "espnId": "401899493"
     },
     {
@@ -2318,9 +2318,9 @@
       "awayTeam": "Padova",
       "stadium": "Romeo Menti di Castellammare",
       "city": "Castellammare di Stabia",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 1,
       "espnId": "401899496"
     },
     {
@@ -2333,9 +2333,9 @@
       "awayTeam": "Benevento",
       "stadium": "Stadio Danilo Martelli",
       "city": "Mantova",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 1,
       "espnId": "401899495"
     },
     {
@@ -2348,9 +2348,9 @@
       "awayTeam": "Palermo",
       "stadium": "Estadio Dino Manuzzi",
       "city": "Cesena",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 0,
       "espnId": "401899498"
     },
     {
