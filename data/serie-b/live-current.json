@@ -2,9 +2,9 @@
   "competition": "Serie B",
   "espnId": "ita.2",
   "date": "2026-12-13",
-  "updatedAt": "2026-12-13T18:30:47.285879+00:00",
+  "updatedAt": "2026-12-13T18:33:42.345252+00:00",
   "total": 5,
-  "liveCount": 0,
+  "liveCount": 1,
   "matches": [
     {
       "id": "401899490",
@@ -81,13 +81,13 @@
       "awayTeam": "Catanzaro",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "SCHEDULED",
-      "espnStatus": "STATUS_SCHEDULED",
-      "statusDetail": "Sun, December 13th at 1:30 PM EST",
-      "state": "pre",
-      "elapsed": "0'",
-      "period": null,
-      "isLive": false,
+      "status": "FIRST_HALF",
+      "espnStatus": "STATUS_FIRST_HALF",
+      "statusDetail": "1'",
+      "state": "in",
+      "elapsed": "1'",
+      "period": 1,
+      "isLive": true,
       "isFinished": false,
       "venue": "Alberto Braglia"
     }
