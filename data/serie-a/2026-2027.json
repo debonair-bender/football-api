@@ -2,7 +2,7 @@
   "competition": "Serie A",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-14T18:43:36.194395+00:00",
+  "updatedAt": "2026-12-15T15:19:09.889423+00:00",
   "matches": [
     {
       "id": "186094",
@@ -2124,8 +2124,8 @@
       "awayTeam": "Genoa",
       "stadium": "New Balance Arena",
       "city": "Bergamo",
-      "status": "LIVE",
-      "homeScore": 1,
+      "status": "FINISHED",
+      "homeScore": 3,
       "awayScore": 0,
       "espnId": "401875032"
     },
@@ -2139,9 +2139,9 @@
       "awayTeam": "Monza",
       "stadium": "Allianz Stadium",
       "city": "Torino",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 2,
       "espnId": "401874783"
     },
     {
