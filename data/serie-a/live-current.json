@@ -2,9 +2,9 @@
   "competition": "Serie A",
   "espnId": "ita.1",
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T19:21:48.412522+00:00",
+  "updatedAt": "2026-12-18T19:24:48.662001+00:00",
   "total": 2,
-  "liveCount": 1,
+  "liveCount": 0,
   "matches": [
     {
       "id": "401875016",
@@ -13,14 +13,14 @@
       "awayTeam": "Lazio",
       "homeScore": 2,
       "awayScore": 6,
-      "status": "SECOND_HALF",
-      "espnStatus": "STATUS_SECOND_HALF",
-      "statusDetail": "90'+2'",
-      "state": "in",
+      "status": "FINISHED",
+      "espnStatus": "STATUS_FULL_TIME",
+      "statusDetail": "FT",
+      "state": "post",
       "elapsed": "90'+2'",
       "period": 2,
-      "isLive": true,
-      "isFinished": false,
+      "isLive": false,
+      "isFinished": true,
       "venue": "Stadio Benito Stirpe"
     },
     {
