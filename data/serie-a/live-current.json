@@ -2,9 +2,9 @@
   "competition": "Serie A",
   "espnId": "ita.1",
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T15:54:47.188686+00:00",
+  "updatedAt": "2026-12-19T15:57:51.061461+00:00",
   "total": 3,
-  "liveCount": 1,
+  "liveCount": 0,
   "matches": [
     {
       "id": "401874973",
@@ -13,14 +13,14 @@
       "awayTeam": "Parma",
       "homeScore": 4,
       "awayScore": 1,
-      "status": "SECOND_HALF",
-      "espnStatus": "STATUS_SECOND_HALF",
-      "statusDetail": "90'+7'",
-      "state": "in",
-      "elapsed": "90'+7'",
+      "status": "FINISHED",
+      "espnStatus": "STATUS_FULL_TIME",
+      "statusDetail": "FT",
+      "state": "post",
+      "elapsed": "90'+8'",
       "period": 2,
-      "isLive": true,
-      "isFinished": false,
+      "isLive": false,
+      "isFinished": true,
       "venue": "Mapei Stadium"
     },
     {
