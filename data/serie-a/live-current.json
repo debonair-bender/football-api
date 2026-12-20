@@ -2,9 +2,9 @@
   "competition": "Serie A",
   "espnId": "ita.1",
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T21:39:47.188509+00:00",
+  "updatedAt": "2026-12-20T21:43:04.557159+00:00",
   "total": 5,
-  "liveCount": 1,
+  "liveCount": 0,
   "matches": [
     {
       "id": "401874836",
@@ -81,14 +81,14 @@
       "awayTeam": "Napoli",
       "homeScore": 2,
       "awayScore": 2,
-      "status": "SECOND_HALF",
-      "espnStatus": "STATUS_IN_PROGRESS",
-      "statusDetail": "90'+4'",
-      "state": "in",
+      "status": "FINISHED",
+      "espnStatus": "STATUS_FULL_TIME",
+      "statusDetail": "FT",
+      "state": "post",
       "elapsed": "90'+4'",
       "period": 2,
-      "isLive": true,
-      "isFinished": false,
+      "isLive": false,
+      "isFinished": true,
       "venue": "New Balance Arena"
     }
   ]
