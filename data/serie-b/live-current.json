@@ -2,9 +2,9 @@
   "competition": "Serie B",
   "espnId": "ita.2",
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T18:30:44.880935+00:00",
+  "updatedAt": "2026-12-27T18:34:01.374525+00:00",
   "total": 9,
-  "liveCount": 0,
+  "liveCount": 1,
   "matches": [
     {
       "id": "401899473",
@@ -149,13 +149,13 @@
       "awayTeam": "Hellas Verona",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "SCHEDULED",
-      "espnStatus": "STATUS_SCHEDULED",
-      "statusDetail": "Sun, December 27th at 1:30 PM EST",
-      "state": "pre",
-      "elapsed": "0'",
-      "period": null,
-      "isLive": false,
+      "status": "FIRST_HALF",
+      "espnStatus": "STATUS_FIRST_HALF",
+      "statusDetail": "1'",
+      "state": "in",
+      "elapsed": "1'",
+      "period": 1,
+      "isLive": true,
       "isFinished": false,
       "venue": "Stadio Luigi Ferraris"
     }
